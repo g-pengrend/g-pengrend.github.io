@@ -28,14 +28,6 @@
 
   const CHAPTER_STOPS = [0.00, 0.165, 0.325, 0.490, 0.645, 0.810, 0.980];
 
-  const STAGE_STATUS_TEXT = {
-    1: ['1. Plain Prompt', '2. Words Fly to .docx', '3. Word .docx Ready'],
-    2: ['1. Island Overview', '2. Zooming East Hub', '3. Visit & Gate Plan'],
-    3: ['1. Card Scan', '2. De-Materialize', '3. Email Studio Ready'],
-    4: ['1. Guest Capture', '2. Live AI Morph', '3. Print + QR Output'],
-    5: ['1. Query Profile', '2. 2-Hop Traversal', '3. Ranked Map Matches']
-  };
-
   let pointerX = 0;
   let pointerY = 0;
   let targetPtrX = 0;
@@ -443,16 +435,6 @@
     stage.style.setProperty('--m2', w2.toFixed(3));
     stage.style.setProperty('--m3', w3.toFixed(3));
 
-    const activeIdx = m < 0.34 ? 0 : m < 0.68 ? 1 : 2;
-    const statusEl = stage.querySelector('[data-status-el]');
-    if (statusEl && STAGE_STATUS_TEXT[idx]) {
-      statusEl.textContent = STAGE_STATUS_TEXT[idx][activeIdx];
-    }
-
-    stage.querySelectorAll('.morph-step-btn').forEach((b, bi) => {
-      b.classList.toggle('is-current', bi === activeIdx);
-    });
-
     if (idx === 1) {
       updateEliteFlip(sceneEl, stage, m);
     } else if (idx === 2) {
@@ -586,6 +568,7 @@
   }
 
   function updateChapterRail(p) {
+    chapterRail?.style.setProperty('--scroll-p', clamp01(p).toFixed(4));
     let activeChapter = 0;
     for (let i = 0; i < WINDOWS.length; i++) {
       const w = WINDOWS[i];
@@ -611,14 +594,12 @@
     if (showChrome) {
       topChrome?.classList.remove('is-hidden');
       topChrome?.removeAttribute('inert');
-      chapterRail?.classList.remove('is-hidden');
-      chapterRail?.removeAttribute('inert');
     } else {
       topChrome?.classList.add('is-hidden');
       topChrome?.setAttribute('inert', '');
-      chapterRail?.classList.add('is-hidden');
-      chapterRail?.setAttribute('inert', '');
     }
+    chapterRail?.classList.remove('is-hidden');
+    chapterRail?.removeAttribute('inert');
 
     for (let i = 0; i < scenes.length; i++) {
       applyScene(scenes[i], i, p);
@@ -673,18 +654,6 @@
     btn.addEventListener('click', () => {
       const stageEl = btn.closest('.morph-stage');
       switchStageTab(stageEl, btn.getAttribute('data-switch-tab'));
-    });
-  });
-
-  document.querySelectorAll('.morph-step-btn[data-jump-p]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const stageEl = btn.closest('.morph-stage');
-      switchStageTab(stageEl, 'morph');
-      if (stageEl?.dataset.morph === 'graph' && graphAutoPlay) {
-        setGraphAutoPlay(false);
-      }
-      const target = parseFloat(btn.getAttribute('data-jump-p'));
-      if (Number.isFinite(target)) scrollToProgress(target);
     });
   });
 

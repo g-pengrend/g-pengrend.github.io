@@ -38,8 +38,12 @@
     </div>
   </header>
 
-  <!-- Right-edge chapter progress rail: hidden and inert at p = 0 -->
-  <nav id="chapter-rail" class="chapter-rail is-hidden" aria-label="Chapter progress" inert>
+  <!-- Right-edge chapter progress rail: always visible to show live scroll motion -->
+  <nav id="chapter-rail" class="chapter-rail" aria-label="Chapter progress">
+    <div class="rail-track" aria-hidden="true">
+      <div class="rail-fill"></div>
+      <div class="rail-thumb"></div>
+    </div>
     <button type="button" class="rail-dot" data-jump-scene="0" aria-label="Cover: Introduction">
       <span class="rail-tip">00 Cover</span>
     </button>
@@ -134,7 +138,7 @@
             </ul>
             <div class="pocket-actions">
               <a class="journey-link" href="./projects/elite.html">
-                Explore User Journey &rarr;
+                Click me! For Details
               </a>
             </div>
           </div>
@@ -161,7 +165,6 @@
                   Workspace UI
                 </button>
               </div>
-              <span class="stage-status" data-status-el>1. Plain Prompt</span>
             </div>
 
             <div class="morph-viewport elite-physics-viewport">
@@ -269,12 +272,6 @@
                 </div>
               </div>
             </div>
-
-            <div class="morph-stepper">
-              <button type="button" class="morph-step-btn" data-jump-p="0.11">1. Type Prompt</button>
-              <button type="button" class="morph-step-btn" data-jump-p="0.16">2. Words Fly</button>
-              <button type="button" class="morph-step-btn" data-jump-p="0.21">3. Word .docx</button>
-            </div>
           </div>
         </div>
         <img
@@ -326,7 +323,6 @@
                   6-Stage Pipeline
                 </button>
               </div>
-              <span class="stage-status" data-status-el>1. Island Overview</span>
             </div>
 
             <div class="morph-viewport map-viewport">
@@ -387,12 +383,6 @@
                 </div>
               </div>
             </div>
-
-            <div class="morph-stepper">
-              <button type="button" class="morph-step-btn" data-jump-p="0.275">1. Island Map</button>
-              <button type="button" class="morph-step-btn" data-jump-p="0.325">2. Zoom Cluster</button>
-              <button type="button" class="morph-step-btn" data-jump-p="0.375">3. Visit Plan</button>
-            </div>
           </div>
 
           <div class="copy-pocket">
@@ -410,7 +400,7 @@
             </ul>
             <div class="pocket-actions">
               <a class="journey-link" href="./projects/interntrack.html">
-                Explore User Journey &rarr;
+                Click me! For Details
               </a>
             </div>
           </div>
@@ -448,7 +438,7 @@
             </ul>
             <div class="pocket-actions">
               <a class="journey-link" href="./projects/leadflow.html">
-                Explore User Journey &rarr;
+                Click me! For Details
               </a>
             </div>
           </div>
@@ -475,7 +465,6 @@
                   ACRA Verification Desk
                 </button>
               </div>
-              <span class="stage-status" data-status-el>1. Card Scan</span>
             </div>
 
             <div class="morph-viewport lf-physics-viewport">
@@ -613,12 +602,6 @@
                 </div>
               </div>
             </div>
-
-            <div class="morph-stepper">
-              <button type="button" class="morph-step-btn" data-jump-p="0.43">1. Scan Card</button>
-              <button type="button" class="morph-step-btn" data-jump-p="0.485">2. De-Materialize</button>
-              <button type="button" class="morph-step-btn" data-jump-p="0.54">3. Email Studio</button>
-            </div>
           </div>
         </div>
         <img
@@ -661,7 +644,6 @@
                   Theme Hub UI
                 </button>
               </div>
-              <span class="stage-status" data-status-el>1. Guest Capture</span>
             </div>
 
             <div class="morph-viewport studio-viewport">
@@ -709,12 +691,6 @@
                 </div>
               </div>
             </div>
-
-            <div class="morph-stepper">
-              <button type="button" class="morph-step-btn" data-jump-p="0.60">1. Before</button>
-              <button type="button" class="morph-step-btn" data-jump-p="0.645">2. Live Morph</button>
-              <button type="button" class="morph-step-btn" data-jump-p="0.69">3. Print + QR</button>
-            </div>
           </div>
 
           <div class="copy-pocket">
@@ -732,7 +708,7 @@
             </ul>
             <div class="pocket-actions">
               <a class="journey-link journey-link-amber" href="./projects/photobooth.html">
-                Explore User Journey &rarr;
+                Click me! For Details
               </a>
             </div>
           </div>
@@ -770,7 +746,7 @@
             </ul>
             <div class="pocket-actions">
               <a class="journey-link" href="./projects/graph.html">
-                Explore User Journey &rarr;
+                Click me! For Details
               </a>
             </div>
           </div>
@@ -806,7 +782,6 @@
                   Ranked Output
                 </button>
               </div>
-              <span class="stage-status" data-status-el>1. Query Profile</span>
             </div>
 
             <div class="morph-viewport graph-video-viewport">
@@ -853,12 +828,6 @@
                   Top-K ranked matches with semantic and GraphSAGE topology score breakdown
                 </div>
               </div>
-            </div>
-
-            <div class="morph-stepper">
-              <button type="button" class="morph-step-btn" data-jump-p="0.755">1. Query</button>
-              <button type="button" class="morph-step-btn" data-jump-p="0.805">2. GraphSAGE Pulse</button>
-              <button type="button" class="morph-step-btn" data-jump-p="0.860">3. Ranked Map</button>
             </div>
           </div>
         </div>
