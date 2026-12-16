@@ -167,6 +167,8 @@
     }
     if (!graphVideo) return;
     if (playing) {
+      graphVideo.style.setProperty('--graph-zoom', '1');
+      graphVideo.style.setProperty('--graph-m-zoom', '1');
       graphVideo.loop = true;
       graphVideo.play().catch(() => {});
     } else {
@@ -394,6 +396,16 @@
         graphPhasePill.className = 'm-pill m-pill-emerald';
         graphPhaseDetail.textContent = 'Top Matches & Affinity Decomposition';
       }
+    }
+
+    if (graphVideo) {
+      const zoomMix = forceReduced
+        ? (m >= 0.25 && m < 0.68 ? 1 : 0)
+        : smoothstep(0.18, 0.30, m) * (1 - smoothstep(0.62, 0.74, m));
+      const deskZoom = graphAutoPlay ? 1.0 : lerp(1.0, 1.42, zoomMix);
+      const mobZoom = graphAutoPlay ? 1.0 : lerp(1.0, 1.24, zoomMix);
+      graphVideo.style.setProperty('--graph-zoom', deskZoom.toFixed(3));
+      graphVideo.style.setProperty('--graph-m-zoom', mobZoom.toFixed(3));
     }
 
     if (!graphVideo || graphAutoPlay) return;

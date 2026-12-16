@@ -1641,11 +1641,22 @@ html, body {
   flex-direction: column;
 }
 
-.graph-video {
-  width: 100%;
+.graph-video-wrap {
   flex: 1;
   min-height: 0;
-  object-fit: contain;
+  width: 100%;
+  overflow: hidden;
+  background: #070B14;
+  position: relative;
+}
+
+.graph-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 6% 50%;
+  transform-origin: 64% 56%;
+  transform: scale(var(--graph-zoom, 1));
   background: #070B14;
   display: block;
 }
@@ -2005,6 +2016,7 @@ html, body {
   .studio-badge { font-size: 0.58rem; padding: 4px 4px; }
 
   .graph-hud-info .m-tag { display: none; }
+  .graph-video { object-fit: contain; transform: scale(var(--graph-m-zoom, 1)); }
   .morph-step-btn { font-size: 0.68rem; padding: 6px 4px; }
 
   .finale-pocket { width: calc(100vw - 32px); padding: 16px; }
