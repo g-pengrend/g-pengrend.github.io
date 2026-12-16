@@ -468,23 +468,23 @@ html, body {
   color: var(--ink-secondary);
 }
 
-/* Middle Chapters Layout: Wider 64% Interactive Stage */
+/* Middle Chapters Layout: Spacious 72% Interactive Stage on Desktop */
 .scene-content {
   position: fixed;
   z-index: 8;
-  top: 52.5%;
+  top: 53.5%;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: min(1340px, 92vw);
+  width: min(1680px, calc(100vw - 96px));
   display: grid;
-  grid-template-columns: minmax(300px, 0.72fr) minmax(0, 1.28fr);
+  grid-template-columns: minmax(290px, 0.56fr) minmax(0, 1.44fr);
   align-items: center;
-  gap: clamp(20px, 3vw, 44px);
+  gap: clamp(22px, 2.8vw, 48px);
   pointer-events: none;
 }
 
 .scene-content.layout-copy-right {
-  grid-template-columns: minmax(0, 1.28fr) minmax(300px, 0.72fr);
+  grid-template-columns: minmax(0, 1.44fr) minmax(290px, 0.56fr);
 }
 
 .copy-pocket {
@@ -702,7 +702,7 @@ html, body {
 .morph-viewport {
   position: relative;
   width: 100%;
-  height: clamp(420px, 56dvh, 535px);
+  height: clamp(480px, 68dvh, 740px);
   border-radius: 16px;
   background: rgba(9, 14, 26, 0.96);
   border: 1px solid rgba(56, 189, 248, 0.34);
@@ -1908,10 +1908,10 @@ html, body {
 /* Short-height 16:9 laptop adjustments (1366x768) */
 @media (max-height: 800px) and (min-width: 901px) {
   .cover-pocket { top: 17%; }
-  .scene-content { width: min(1240px, 91vw); gap: 24px; top: 53%; }
+  .scene-content { width: min(1480px, calc(100vw - 88px)); gap: 24px; top: 54%; }
   .copy-pocket h2 { font-size: clamp(1.48rem, 2.35vw, 2.1rem); }
   .copy-pocket p { font-size: 0.88rem; }
-  .morph-viewport { height: clamp(340px, 53dvh, 425px); }
+  .morph-viewport { height: clamp(400px, 64dvh, 510px); }
   .word-ribbon { display: none; }
 }
 
