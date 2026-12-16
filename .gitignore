@@ -1,0 +1,6 @@
+work/
+qa-captures/
+.env
+.venv/
+.DS_Store
+*.log

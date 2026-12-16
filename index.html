@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brandon Gay - Practical AI &amp; Internal Systems</title>
+  <meta
+    name="description"
+    content="Practical AI, internal automation, spatial graph intelligence, and interactive event systems portfolio by Brandon Gay."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Boot loader gated on Beat-0 assets; instantly hidden on ?screenshot=1 -->
+  <div id="stage-loader" class="stage-loader" aria-hidden="true">
+    <div class="loader-mark">Brandon Gay</div>
+    <div class="loader-bar"><span class="loader-fill"></span></div>
+  </div>
+
+  <!-- Minimal top chrome: hidden and inert at p = 0, revealed smoothly on scroll -->
+  <header id="top-chrome" class="top-chrome is-hidden" inert>
+    <button type="button" class="brand-mark" id="btn-home" data-qa-label="brand: Brandon Gay">
+      Brandon Gay
+    </button>
+    <div class="header-actions">
+      <button type="button" class="nav-btn nav-btn-ghost" id="btn-open-summary">
+        1-Page Summary
+      </button>
+      <button type="button" class="nav-btn nav-btn-accent" id="btn-jump-finale">
+        Next Steps
+      </button>
+    </div>
+  </header>
+
+  <!-- Right-edge chapter progress rail: hidden and inert at p = 0 -->
+  <nav id="chapter-rail" class="chapter-rail is-hidden" aria-label="Chapter progress" inert>
+    <button type="button" class="rail-dot" data-jump-scene="0" aria-label="Cover: Introduction">
+      <span class="rail-tip">00 Cover</span>
+    </button>
+    <button type="button" class="rail-dot" data-jump-scene="1" aria-label="Chapter 1: E.LITE AI">
+      <span class="rail-tip">01 E.LITE · AI Docs</span>
+    </button>
+    <button type="button" class="rail-dot" data-jump-scene="2" aria-label="Chapter 2: InternTrack">
+      <span class="rail-tip">02 InternTrack · Ops Map</span>
+    </button>
+    <button type="button" class="rail-dot" data-jump-scene="3" aria-label="Chapter 3: LeadFlow AI">
+      <span class="rail-tip">03 LeadFlow · Card CRM</span>
+    </button>
+    <button type="button" class="rail-dot" data-jump-scene="4" aria-label="Chapter 4: 4D Vision Studio">
+      <span class="rail-tip">04 4D Studio · AI Booth</span>
+    </button>
+    <button type="button" class="rail-dot" data-jump-scene="5" aria-label="Chapter 5: Spatial Graph AI">
+      <span class="rail-tip">05 GraphSAGE · Job Rec</span>
+    </button>
+    <button type="button" class="rail-dot" data-jump-scene="6" aria-label="Summary and Links">
+      <span class="rail-tip">06 Summary</span>
+    </button>
+  </nav>
+
+  <!-- Fixed 2.5D parallax viewport stage -->
+  <main id="stage" class="stage" aria-label="AI Portfolio Showcase">
+    <div class="stage-frame" id="stage-frame">
+
+      <!-- CHAPTER 0: OPENING COVER (Pure 3-Plane Architectural Parallax) -->
+      <section class="scene scene-cover is-active" data-scene="0" aria-label="Introduction">
+        <img
+          class="layer layer-scene"
+          src="./assets/layers/s1-scene.webp"
+          alt="Singapore twilight skyline across calm water"
+          data-beat0="1"
+          fetchpriority="high"
+        />
+        <img
+          class="layer layer-mid"
+          src="./assets/layers/s1-mid.webp"
+          alt=""
+          aria-hidden="true"
+          data-beat0="1"
+          fetchpriority="high"
+        />
+
+        <!-- Cover Title sandwiched in Z-order between s1-mid and s1-near -->
+        <div class="cover-pocket">
+          <h1 class="cover-title" data-qa-label="cover: Brandon Gay">Brandon Gay</h1>
+          <p class="cover-role">Practical AI &amp; Internal Systems</p>
+          <p class="cover-sub">
+            13+ years across M&amp;E, operations &amp; AI · MSc Information Systems, NTU
+          </p>
+        </div>
+
+        <div class="scroll-cue" id="scroll-cue" aria-hidden="true">
+          <span class="scroll-cue-line"></span>
+          <span class="scroll-cue-text">Scroll to explore</span>
+        </div>
+
+        <img
+          class="layer layer-near layer-anchor-left"
+          src="./assets/layers/s1-near.webp"
+          alt=""
+          aria-hidden="true"
+          data-beat0="1"
+          fetchpriority="high"
+        />
+      </section>
+
+      <!-- CHAPTER 1: E.LITE AI (DOM FLIP Word Flight into Lightweight Word .docx Mimic) -->
+      <section class="scene scene-project scene-cyan" data-scene="1" aria-label="Internal AI and Document Automation">
+        <img
+          class="layer layer-scene"
+          src="./assets/layers/s2-scene.webp"
+          alt=""
+          aria-hidden="true"
+        />
+        <div class="scene-glow" aria-hidden="true"></div>
+        <div class="scene-content layout-copy-left">
+          <div class="copy-pocket">
+            <span class="chapter-eyebrow">01 / E.LITE AI · PRIVATE AI ASSISTANT</span>
+            <h2>On-Premise AI &amp; Word .docx Generator</h2>
+            <p>
+              A private internal AI workspace for SOP lookup and automated document drafting. Type a
+              plain request and watch key sections lift directly into a formatted Word
+              <code>.docx</code> file with zero external data exposure.
+            </p>
+            <ul class="outcome-chips" aria-label="Key outcomes">
+              <li>120+ Concurrent Users</li>
+              <li>Zero Public Data Exposure</li>
+              <li>Auto-Formatted Word Docs</li>
+            </ul>
+            <div class="pocket-actions">
+              <a class="journey-link" href="./projects/elite.html">
+                Explore User Journey &rarr;
+              </a>
+            </div>
+          </div>
+
+          <div class="morph-stage morph-elite" data-morph="elite">
+            <div class="stage-topbar" role="tablist" aria-label="E.LITE AI views">
+              <div class="stage-tabs">
+                <button
+                  type="button"
+                  class="stage-tab is-active"
+                  role="tab"
+                  aria-selected="true"
+                  data-stage-tab="morph"
+                >
+                  Prompt to .docx
+                </button>
+                <button
+                  type="button"
+                  class="stage-tab"
+                  role="tab"
+                  aria-selected="false"
+                  data-stage-tab="shot-ui"
+                >
+                  Workspace UI
+                </button>
+              </div>
+              <span class="stage-status" data-status-el>1. Plain Prompt</span>
+            </div>
+
+            <div class="morph-viewport elite-physics-viewport">
+              <div class="stage-pane stage-pane-morph is-visible" data-pane="morph">
+                <!-- Prompt bar starts centered large, docks cleanly to the top -->
+                <div class="elite-prompt-bar">
+                  <div class="m-bar">
+                    <span class="m-pill m-pill-cyan">Private Prompt</span>
+                    <span class="m-tag">On-Premises · Zero External Data</span>
+                  </div>
+                  <div class="elite-typed-line">
+                    "Draft an <span class="flip-src" data-flip-id="1">Onboarding &amp; Safety SOP</span>
+                    for new operations staff covering <span class="flip-src" data-flip-id="2">Safety Checkpoints</span>,
+                    a <span class="flip-src" data-flip-id="3">5-Day Training Plan</span>, and
+                    <span class="flip-src" data-flip-id="4">Supervisor Sign-Off</span>."<span class="typed-cursor" aria-hidden="true"></span>
+                  </div>
+                </div>
+
+                <!-- Lightweight Microsoft Word .docx Mimic -->
+                <div class="word-sim-wrap">
+                  <div class="word-titlebar">
+                    <span class="word-icon">W</span>
+                    <span class="word-filename">Onboarding_Training_SOP.docx</span>
+                    <span class="word-autosave">AutoSave On</span>
+                    <span class="word-winbtns" aria-hidden="true">_ &nbsp; &#9633; &nbsp; &times;</span>
+                  </div>
+                  <div class="word-ribbon" aria-hidden="true">
+                    <span class="ribbon-tab is-active">Home</span>
+                    <span class="ribbon-tab">Insert</span>
+                    <span class="ribbon-tab">Layout</span>
+                    <span class="ribbon-sep"></span>
+                    <span class="ribbon-chip">Calibri · 11</span>
+                    <span class="ribbon-chip"><b>B</b> &nbsp;<i>I</i> &nbsp;<u>U</u></span>
+                    <span class="ribbon-chip is-accent">Heading 1</span>
+                    <span class="ribbon-chip">Table</span>
+                  </div>
+                  <div class="word-canvas">
+                    <div class="word-paper">
+                      <div class="word-doc-h">
+                        <span class="flip-dst" data-flip-dst="1">OPERATIONS STAFF ONBOARDING &amp; SAFETY SOP</span>
+                      </div>
+                      <div class="word-doc-sub">
+                        Approved Internal Handbook · Rev 2.4 · Confidential
+                      </div>
+
+                      <div class="word-sec">
+                        <div class="word-sec-h">
+                          <span class="flip-dst" data-flip-dst="2">1. Safety Checkpoints</span>
+                        </div>
+                        <ul class="word-bullets">
+                          <li>Verify PPE compliance, floor badge access, and zone briefing prior to shift start.</li>
+                          <li>Log hazard orientation and emergency assembly inspection before equipment sign-off.</li>
+                        </ul>
+                      </div>
+
+                      <div class="word-sec">
+                        <div class="word-sec-h">
+                          <span class="flip-dst" data-flip-dst="3">2. 5-Day Training Plan</span>
+                        </div>
+                        <div class="word-doc-table">
+                          <div class="word-tr word-th">
+                            <span>Module</span><span>Schedule</span><span>Owner</span>
+                          </div>
+                          <div class="word-tr">
+                            <span>Site &amp; Safety Induction</span><span>Day 1 · 9:00 AM</span><span>Ops Lead</span>
+                          </div>
+                          <div class="word-tr">
+                            <span>Core Workflow Systems</span><span>Day 2–4</span><span>Team Mentor</span>
+                          </div>
+                          <div class="word-tr">
+                            <span>Practical QA Review</span><span>Day 5 · 4:00 PM</span><span>Supervisor</span>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="word-sign-row">
+                        <span class="word-sign-field">
+                          <span class="flip-dst" data-flip-dst="4">Supervisor Sign-Off</span>:
+                          <span class="word-sign-line">___________________</span>
+                        </span>
+                        <span class="word-date-field">Date: ___ / ___ / 2026</span>
+                        <span class="word-ready-tag">Ready .docx</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Floating FLIP clones computed dynamically from src to dst rects -->
+                <div class="elite-fly-layer" aria-hidden="true">
+                  <span class="flip-fly" data-flip-fly="1">Onboarding &amp; Safety SOP</span>
+                  <span class="flip-fly" data-flip-fly="2">Safety Checkpoints</span>
+                  <span class="flip-fly" data-flip-fly="3">5-Day Training Plan</span>
+                  <span class="flip-fly" data-flip-fly="4">Supervisor Sign-Off</span>
+                </div>
+              </div>
+
+              <div class="stage-pane stage-pane-media" data-pane="shot-ui">
+                <img
+                  class="stage-real-img"
+                  src="./assets/screenshots/elite-docs.png"
+                  alt="Private internal AI chat workspace generating a structured Word document"
+                />
+                <div class="stage-media-caption">
+                  Live self-hosted workspace converting plain prompts into OpenXML .docx templates
+                </div>
+              </div>
+            </div>
+
+            <div class="morph-stepper">
+              <button type="button" class="morph-step-btn" data-jump-p="0.11">1. Type Prompt</button>
+              <button type="button" class="morph-step-btn" data-jump-p="0.16">2. Words Fly</button>
+              <button type="button" class="morph-step-btn" data-jump-p="0.21">3. Word .docx</button>
+            </div>
+          </div>
+        </div>
+        <img
+          class="layer layer-near layer-anchor-right layer-tuck-right"
+          src="./assets/layers/s2-near.webp"
+          alt=""
+          aria-hidden="true"
+        />
+      </section>
+
+      <!-- CHAPTER 2: INTERNTRACK (Full-Bleed Singapore 34-Placement Map Zoom + Tabs) -->
+      <section class="scene scene-project scene-teal" data-scene="2" aria-label="Spreadsheet and Operations Consolidation">
+        <img
+          class="layer layer-scene"
+          src="./assets/layers/s3-scene.webp"
+          alt=""
+          aria-hidden="true"
+        />
+        <div class="scene-glow" aria-hidden="true"></div>
+        <div class="scene-content layout-copy-right">
+          <div class="morph-stage morph-interntrack" data-morph="interntrack">
+            <div class="stage-topbar" role="tablist" aria-label="InternTrack views">
+              <div class="stage-tabs">
+                <button
+                  type="button"
+                  class="stage-tab is-active"
+                  role="tab"
+                  aria-selected="true"
+                  data-stage-tab="morph"
+                >
+                  Singapore Map Zoom
+                </button>
+                <button
+                  type="button"
+                  class="stage-tab"
+                  role="tab"
+                  aria-selected="false"
+                  data-stage-tab="shot-matcher"
+                >
+                  Proximity Matcher
+                </button>
+                <button
+                  type="button"
+                  class="stage-tab"
+                  role="tab"
+                  aria-selected="false"
+                  data-stage-tab="shot-pipeline"
+                >
+                  6-Stage Pipeline
+                </button>
+              </div>
+              <span class="stage-status" data-status-el>1. Island Overview</span>
+            </div>
+
+            <div class="morph-viewport map-viewport">
+              <div class="stage-pane stage-pane-morph is-visible" data-pane="morph">
+                <div class="map-canvas-inner" id="map-canvas-inner">
+                  <img
+                    class="map-canvas-img"
+                    src="./assets/screenshots/interntrack-map2.png"
+                    alt="Singapore map showing 34 placed allocations across 22 host sites"
+                  />
+                  <span class="map-pin pin-east" aria-hidden="true"></span>
+                  <span class="map-reticle" aria-hidden="true"></span>
+                </div>
+
+                <div class="map-overlay-badge">
+                  <span class="m-pill m-pill-cyan">Live Singapore Cohort Map</span>
+                  <span class="m-tag">34 Placed · 22 Host Sites</span>
+                </div>
+
+                <div class="map-visit-card">
+                  <div class="m-bar">
+                    <span class="m-pill m-pill-emerald">East Zone · Ubi Hub (DEMO26A)</span>
+                    <span class="m-tag">Status: 4/4 Gates Done</span>
+                  </div>
+                  <div class="m-visit-title">Meridian Spatial &amp; Events Pte Ltd</div>
+                  <div class="m-visit-grid">
+                    <div class="m-mini-card">
+                      <span class="m-mini-k">Assigned Cohort</span>
+                      <span class="m-mini-v">Alex Tan · Supervisor: Marcus Chen</span>
+                    </div>
+                    <div class="m-mini-card">
+                      <span class="m-mini-k">Scheduled Visit</span>
+                      <span class="m-mini-v">Thu 10:30 AM · SLA OneMap Verified</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-pane stage-pane-media" data-pane="shot-matcher">
+                <img
+                  class="stage-real-img"
+                  src="./assets/screenshots/interntrack.png"
+                  alt="InternTrack travel distance matcher showing proximity-sorted companies"
+                />
+                <div class="stage-media-caption">
+                  Travel Distance Matcher sorting 6+ consolidated rosters (synthetic DEMO26A data)
+                </div>
+              </div>
+
+              <div class="stage-pane stage-pane-media" data-pane="shot-pipeline">
+                <img
+                  class="stage-real-img"
+                  src="./assets/screenshots/interntrack-pipeline.png"
+                  alt="6-stage placement Kanban and approval pipeline"
+                />
+                <div class="stage-media-caption">
+                  6-stage placement &amp; compliance pipeline replacing manual VLOOKUP tabs
+                </div>
+              </div>
+            </div>
+
+            <div class="morph-stepper">
+              <button type="button" class="morph-step-btn" data-jump-p="0.275">1. Island Map</button>
+              <button type="button" class="morph-step-btn" data-jump-p="0.325">2. Zoom Cluster</button>
+              <button type="button" class="morph-step-btn" data-jump-p="0.375">3. Visit Plan</button>
+            </div>
+          </div>
+
+          <div class="copy-pocket">
+            <span class="chapter-eyebrow">02 / INTERNTRACK · INTERNSHIP OPERATIONS PLATFORM</span>
+            <h2>Internship Placement &amp; Singapore Visit Planner</h2>
+            <p>
+              An operations platform replacing 6+ disconnected Excel rosters with commute-proximity
+              matching, a 6-stage placement pipeline, and a live Singapore map to zoom into host
+              clusters and schedule site visits.
+            </p>
+            <ul class="outcome-chips" aria-label="Key outcomes">
+              <li>Live Singapore Map</li>
+              <li>45%+ Record Mismatches Fixed</li>
+              <li>Visit &amp; Gate Tracking</li>
+            </ul>
+            <div class="pocket-actions">
+              <a class="journey-link" href="./projects/interntrack.html">
+                Explore User Journey &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+        <img
+          class="layer layer-near layer-anchor-left layer-tuck-left"
+          src="./assets/layers/s3-near.webp"
+          alt=""
+          aria-hidden="true"
+        />
+      </section>
+
+      <!-- CHAPTER 3: LEADFLOW AI (3D Card Scan -> Canvas 2D Particle Dissolve -> Field Split -> Email Studio Mimic) -->
+      <section class="scene scene-project scene-emerald" data-scene="3" aria-label="Vendor and Lead Verification">
+        <img
+          class="layer layer-scene"
+          src="./assets/layers/s4-scene.webp"
+          alt=""
+          aria-hidden="true"
+        />
+        <div class="scene-glow" aria-hidden="true"></div>
+        <div class="scene-content layout-copy-left">
+          <div class="copy-pocket">
+            <span class="chapter-eyebrow">03 / LEADFLOW AI · CARD SCANNER &amp; CRM ENRICHER</span>
+            <h2>Business Card Scanner &amp; ACRA Outreach Studio</h2>
+            <p>
+              A batch business card pipeline that extracts contact fields, verifies Singapore ACRA
+              UEN and paid-up capital records, links decision-maker context, and drafts tailored
+              outreach inside Email Studio.
+            </p>
+            <ul class="outcome-chips" aria-label="Key outcomes">
+              <li>Card Element Extraction</li>
+              <li>LinkedIn &amp; ACRA Verification</li>
+              <li>Email Studio Ready</li>
+            </ul>
+            <div class="pocket-actions">
+              <a class="journey-link" href="./projects/leadflow.html">
+                Explore User Journey &rarr;
+              </a>
+            </div>
+          </div>
+
+          <div class="morph-stage morph-leadflow" data-morph="leadflow">
+            <div class="stage-topbar" role="tablist" aria-label="LeadFlow AI views">
+              <div class="stage-tabs">
+                <button
+                  type="button"
+                  class="stage-tab is-active"
+                  role="tab"
+                  aria-selected="true"
+                  data-stage-tab="morph"
+                >
+                  Card to Email Studio
+                </button>
+                <button
+                  type="button"
+                  class="stage-tab"
+                  role="tab"
+                  aria-selected="false"
+                  data-stage-tab="shot-desk"
+                >
+                  ACRA Verification Desk
+                </button>
+              </div>
+              <span class="stage-status" data-status-el>1. Card Scan</span>
+            </div>
+
+            <div class="morph-viewport lf-physics-viewport">
+              <div class="stage-pane stage-pane-morph is-visible" data-pane="morph">
+                <!-- SVG radial extraction wires -->
+                <svg class="lf-wires" viewBox="0 0 600 400" preserveAspectRatio="none" aria-hidden="true">
+                  <line x1="300" y1="165" x2="140" y2="82" />
+                  <line x1="300" y1="165" x2="460" y2="82" />
+                  <line x1="300" y1="225" x2="140" y2="312" />
+                  <line x1="300" y1="225" x2="460" y2="312" />
+                </svg>
+
+                <!-- Deterministic Canvas 2D particle dissolve overlay -->
+                <canvas class="lf-particle-canvas" id="lf-particle-canvas" aria-hidden="true"></canvas>
+
+                <!-- 3D Business Card + Laser Scan + Clip Dissolve -->
+                <div class="lf-card-wrap">
+                  <div class="lf-core-card">
+                    <div class="lf-card-top">
+                      <span class="m-card-kicker">Meridian Spatial &amp; Events Pte Ltd</span>
+                      <span class="lf-card-badge">SG ENTITY</span>
+                    </div>
+                    <div class="m-card-name">Marcus Chen</div>
+                    <div class="m-card-role">President · Operations &amp; Delivery</div>
+                    <div class="lf-card-divider"></div>
+                    <div class="m-card-meta">marcus.chen@meridian-demo.sg &nbsp;·&nbsp; +65 9123 4567</div>
+                    <div class="m-card-meta">UEN 201900123K &nbsp;·&nbsp; 10 Ubi Crescent, Singapore 408564</div>
+                  </div>
+                  <div class="m-scan-beam" aria-hidden="true"></div>
+                </div>
+
+                <!-- 4 Detached Enriched Field Shards -->
+                <div class="lf-shard lf-shard-tl">
+                  <div class="lf-shard-head">
+                    <span class="m-mini-k">Contact &amp; Role</span>
+                    <span class="lf-badge lf-badge-cyan">LinkedIn Verified</span>
+                  </div>
+                  <span class="m-mini-v">Marcus Chen · President</span>
+                </div>
+
+                <div class="lf-shard lf-shard-tr">
+                  <div class="lf-shard-head">
+                    <span class="m-mini-k">Entity Registry</span>
+                    <span class="lf-badge lf-badge-emerald">ACRA Active · S$250K</span>
+                  </div>
+                  <span class="m-mini-v">Meridian Spatial &amp; Events</span>
+                </div>
+
+                <div class="lf-shard lf-shard-bl">
+                  <div class="lf-shard-head">
+                    <span class="m-mini-k">UEN &amp; Sector</span>
+                    <span class="lf-badge lf-badge-emerald">SSIC Verified</span>
+                  </div>
+                  <span class="m-mini-v">UEN 201900123K · Events &amp; Prod.</span>
+                </div>
+
+                <div class="lf-shard lf-shard-br">
+                  <div class="lf-shard-head">
+                    <span class="m-mini-k">Direct Channel</span>
+                    <span class="lf-badge lf-badge-cyan">Decision Maker</span>
+                  </div>
+                  <span class="m-mini-v">marcus.chen@meridian-demo.sg</span>
+                </div>
+
+                <!-- Lightweight LeadFlow Email Studio Mimic -->
+                <div class="lf-email-studio">
+                  <div class="es-header">
+                    <div class="es-brand">
+                      <span class="es-bolt" aria-hidden="true">&#9889;</span>
+                      <strong>LeadFlow Email Studio</strong>
+                      <span class="es-ver">v3.0</span>
+                    </div>
+                    <div class="es-badges">
+                      <span class="m-pill m-pill-emerald">ACRA + LinkedIn Enriched</span>
+                      <span class="es-score">96% Match</span>
+                    </div>
+                  </div>
+
+                  <div class="es-signals">
+                    <span class="es-chip">Marcus Chen · President</span>
+                    <span class="es-chip">UEN 201900123K</span>
+                    <span class="es-chip">Paid-Up S$250,000</span>
+                    <span class="es-chip">Exhibition &amp; Event Production</span>
+                  </div>
+
+                  <div class="es-composer">
+                    <div class="es-row">
+                      <span class="es-lbl">To:</span>
+                      <span class="es-val">Marcus Chen &lt;marcus.chen@meridian-demo.sg&gt;</span>
+                    </div>
+                    <div class="es-row">
+                      <span class="es-lbl">Subject:</span>
+                      <span class="es-val es-subj">
+                        Streamlining Event Ops &amp; Internal AI for <span class="es-hl">Meridian Spatial</span>
+                      </span>
+                    </div>
+                    <div class="es-body">
+                      <p>Hi Marcus,</p>
+                      <p>
+                        Following our conversation around <span class="es-hl">Meridian Spatial's event production</span>
+                        workflows out of Ubi, I drafted a focused pilot showing how private SOP automation
+                        and partner verification cut manual admin between active campaigns.
+                      </p>
+                      <p>
+                        Happy to share a 15-minute sandbox walkthrough covering automated registry checks and
+                        segmented follow-up whenever your schedule permits.
+                      </p>
+                      <p class="es-signoff">Best regards,<br />Brandon Gay</p>
+                    </div>
+                    <div class="es-draft-meta">
+                      Auto-populated from scanned card + ACRA UEN 201900123K · Drafted in 1.4s
+                    </div>
+                  </div>
+
+                  <div class="es-footer">
+                    <div class="es-footer-meta">
+                      <span class="m-pill m-pill-emerald">Ready to Send</span>
+                      <span class="m-chip-sm">28-Col CRM Synced</span>
+                    </div>
+                    <button type="button" class="es-desk-btn" data-switch-tab="shot-desk">
+                      Inspect ACRA Desk &rarr;
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-pane stage-pane-media" data-pane="shot-desk">
+                <img
+                  class="stage-real-img"
+                  src="./assets/screenshots/leadflow.png"
+                  alt="LeadFlow v3.0 Executive Verification Desk showing live ACRA UEN and company audit"
+                />
+                <div class="stage-media-caption">
+                  Live ACRA Verification Desk confirming UEN, paid-up capital, and industry audit
+                </div>
+              </div>
+            </div>
+
+            <div class="morph-stepper">
+              <button type="button" class="morph-step-btn" data-jump-p="0.43">1. Scan Card</button>
+              <button type="button" class="morph-step-btn" data-jump-p="0.485">2. De-Materialize</button>
+              <button type="button" class="morph-step-btn" data-jump-p="0.54">3. Email Studio</button>
+            </div>
+          </div>
+        </div>
+        <img
+          class="layer layer-near layer-anchor-right layer-tuck-right"
+          src="./assets/layers/s4-near.webp"
+          alt=""
+          aria-hidden="true"
+        />
+      </section>
+
+      <!-- CHAPTER 4: 4D VISION STUDIO (Zero-Pillarbox 3-Column 2:3 Portrait Gallery) -->
+      <section class="scene scene-project scene-amber" data-scene="4" aria-label="Experiential Event and Theme Tech">
+        <img
+          class="layer layer-scene"
+          src="./assets/layers/s5-scene.webp"
+          alt=""
+          aria-hidden="true"
+        />
+        <div class="scene-glow" aria-hidden="true"></div>
+        <div class="scene-content layout-copy-right">
+          <div class="morph-stage morph-studio" data-morph="studio">
+            <div class="stage-topbar" role="tablist" aria-label="4D Vision Studio views">
+              <div class="stage-tabs">
+                <button
+                  type="button"
+                  class="stage-tab is-active"
+                  role="tab"
+                  aria-selected="true"
+                  data-stage-tab="morph"
+                >
+                  Before / Morph / After
+                </button>
+                <button
+                  type="button"
+                  class="stage-tab"
+                  role="tab"
+                  aria-selected="false"
+                  data-stage-tab="shot-hub"
+                >
+                  Theme Hub UI
+                </button>
+              </div>
+              <span class="stage-status" data-status-el>1. Guest Capture</span>
+            </div>
+
+            <div class="morph-viewport studio-viewport">
+              <div class="stage-pane stage-pane-morph is-visible" data-pane="morph">
+                <div class="studio-trio-grid">
+                  <div class="studio-card studio-card-1">
+                    <img
+                      class="studio-media"
+                      src="./assets/media/photobooth-before.webp"
+                      alt="Guest selfie captured before AI styling"
+                    />
+                    <span class="studio-badge">1. Before · Capture</span>
+                  </div>
+                  <div class="studio-card studio-card-2">
+                    <video
+                      id="studio-video"
+                      class="studio-media"
+                      src="./assets/media/photobooth-morph.mp4"
+                      loop
+                      muted
+                      playsinline
+                      preload="metadata"
+                    ></video>
+                    <span class="studio-badge studio-badge-amber">2. Live AI Morph</span>
+                  </div>
+                  <div class="studio-card studio-card-3">
+                    <img
+                      class="studio-media"
+                      src="./assets/media/photobooth-after.webp"
+                      alt="Final stylized branded Polaroid print card"
+                    />
+                    <span class="studio-badge studio-badge-emerald">3. After · Print + QR</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-pane stage-pane-media" data-pane="shot-hub">
+                <img
+                  class="stage-real-img"
+                  src="./assets/screenshots/photobooth.png"
+                  alt="4D Vision Studio multi-event theme selector kiosk UI"
+                />
+                <div class="stage-media-caption">
+                  Multi-Event Theme Hub launching reusable branded booth campaigns in hours
+                </div>
+              </div>
+            </div>
+
+            <div class="morph-stepper">
+              <button type="button" class="morph-step-btn" data-jump-p="0.60">1. Before</button>
+              <button type="button" class="morph-step-btn" data-jump-p="0.645">2. Live Morph</button>
+              <button type="button" class="morph-step-btn" data-jump-p="0.69">3. Print + QR</button>
+            </div>
+          </div>
+
+          <div class="copy-pocket">
+            <span class="chapter-eyebrow">04 / 4D VISION STUDIO · AI PHOTO &amp; VIDEO BOOTH</span>
+            <h2>Interactive AI Morph Booth &amp; Theme Engine</h2>
+            <p>
+              A dual-GPU event booth turning one guest selfie into a styled portrait, animated morph
+              video, and instant QR print, paired with automated theming that cuts campaign setup
+              from 1–2 weeks to 2–3 hours.
+            </p>
+            <ul class="outcome-chips outcome-chips-amber" aria-label="Key outcomes">
+              <li>1–2 Weeks to 2–3 Hours</li>
+              <li>Multi-Event Theme Hub</li>
+              <li>Live Photo &amp; Video Booth</li>
+            </ul>
+            <div class="pocket-actions">
+              <a class="journey-link journey-link-amber" href="./projects/photobooth.html">
+                Explore User Journey &rarr;
+              </a>
+            </div>
+          </div>
+        </div>
+        <img
+          class="layer layer-near layer-anchor-left"
+          src="./assets/layers/s5-near.webp"
+          alt=""
+          aria-hidden="true"
+        />
+      </section>
+
+      <!-- CHAPTER 5: SPATIAL GRAPH AI (Real Cropped GraphSAGE Video Stage + Tabs) -->
+      <section class="scene scene-project scene-cyan" data-scene="5" aria-label="Graph Spatial Job Intelligence">
+        <img
+          class="layer layer-scene"
+          src="./assets/layers/s7-scene.webp"
+          alt=""
+          aria-hidden="true"
+        />
+        <div class="scene-glow" aria-hidden="true"></div>
+        <div class="scene-content layout-copy-left">
+          <div class="copy-pocket">
+            <span class="chapter-eyebrow">05 / SPATIAL GRAPH AI · SINGAPORE JOB RECOMMENDER</span>
+            <h2>GraphSAGE Spatial Job Recommender</h2>
+            <p>
+              A graph neural job recommender mapping 25,610 Singapore roles across 79.4M skill and
+              transit edges. Select a profile or upload a resume to watch 2-hop attention traverse
+              the network and rank matches within your commute radius.
+            </p>
+            <ul class="outcome-chips" aria-label="Key outcomes">
+              <li>25,610+ Job Nodes</li>
+              <li>2-Hop Graph Traversal</li>
+              <li>Singapore Hub Commute Match</li>
+            </ul>
+            <div class="pocket-actions">
+              <a class="journey-link" href="./projects/graph.html">
+                Explore User Journey &rarr;
+              </a>
+            </div>
+          </div>
+
+          <div class="morph-stage morph-graph" data-morph="graph">
+            <div class="stage-topbar" role="tablist" aria-label="Spatial Graph AI views">
+              <div class="stage-tabs">
+                <button
+                  type="button"
+                  class="stage-tab is-active"
+                  role="tab"
+                  aria-selected="true"
+                  data-stage-tab="morph"
+                >
+                  Live Graph Traversal
+                </button>
+                <button
+                  type="button"
+                  class="stage-tab"
+                  role="tab"
+                  aria-selected="false"
+                  data-stage-tab="shot-radar"
+                >
+                  2-Hop Radar
+                </button>
+                <button
+                  type="button"
+                  class="stage-tab"
+                  role="tab"
+                  aria-selected="false"
+                  data-stage-tab="shot-results"
+                >
+                  Ranked Output
+                </button>
+              </div>
+              <span class="stage-status" data-status-el>1. Query Profile</span>
+            </div>
+
+            <div class="morph-viewport graph-video-viewport">
+              <div class="stage-pane stage-pane-morph is-visible" data-pane="morph">
+                <video
+                  id="graph-video"
+                  class="graph-video"
+                  src="./assets/media/graph-traversal.mp4"
+                  poster="./assets/media/graph-poster.webp"
+                  muted
+                  playsinline
+                  preload="metadata"
+                ></video>
+
+                <div class="graph-hud-bar">
+                  <div class="graph-hud-info">
+                    <span class="m-pill m-pill-cyan" id="graph-phase-pill">1. Query Profile</span>
+                    <span class="m-tag" id="graph-phase-detail">25,610 Nodes · 79.4M GraphSAGE Edges</span>
+                  </div>
+                  <button type="button" class="graph-play-btn" id="btn-graph-play">
+                    Play 1x Clip
+                  </button>
+                </div>
+              </div>
+
+              <div class="stage-pane stage-pane-media" data-pane="shot-radar">
+                <img
+                  class="stage-real-img"
+                  src="./assets/screenshots/graph-radar.png"
+                  alt="GraphSAGE 2-hop attention traversal heatmap and Singapore node network"
+                />
+                <div class="stage-media-caption">
+                  Live GraphSAGE 2-hop attention traversal over Singapore transit corridors
+                </div>
+              </div>
+
+              <div class="stage-pane stage-pane-media" data-pane="shot-results">
+                <img
+                  class="stage-real-img"
+                  src="./assets/screenshots/graph-results.png"
+                  alt="Ranked spatial job matches ordered by affinity and commute radius"
+                />
+                <div class="stage-media-caption">
+                  Top-K ranked matches with semantic and GraphSAGE topology score breakdown
+                </div>
+              </div>
+            </div>
+
+            <div class="morph-stepper">
+              <button type="button" class="morph-step-btn" data-jump-p="0.755">1. Query</button>
+              <button type="button" class="morph-step-btn" data-jump-p="0.805">2. GraphSAGE Pulse</button>
+              <button type="button" class="morph-step-btn" data-jump-p="0.860">3. Ranked Map</button>
+            </div>
+          </div>
+        </div>
+        <img
+          class="layer layer-near layer-anchor-right layer-tuck-right"
+          src="./assets/layers/s7-near.webp"
+          alt=""
+          aria-hidden="true"
+        />
+      </section>
+
+      <!-- CHAPTER 6: FINALE & SUMMARY (Pure 3-Plane Architectural Parallax) -->
+      <section class="scene scene-finale" data-scene="6" aria-label="Next Steps and Summary">
+        <img
+          class="layer layer-scene"
+          src="./assets/layers/s6-scene.webp"
+          alt="Executive terrace overlooking twilight Singapore lights"
+        />
+        <img
+          class="layer layer-mid"
+          src="./assets/layers/s6-mid.webp"
+          alt=""
+          aria-hidden="true"
+        />
+        <div class="finale-pocket">
+          <h2>Practical AI Systems Built End to End</h2>
+          <p>
+            From private on-premise document automation and spatial graph engines to interactive
+            event hardware. Open the 1-page summary or explore repositories and background below.
+          </p>
+          <div class="finale-actions">
+            <button type="button" class="cta-btn cta-primary" id="btn-finale-summary">
+              View 1-Page Summary
+            </button>
+            <a
+              class="cta-btn cta-secondary"
+              href="https://github.com/g-pengrend"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub Portfolio
+            </a>
+            <a
+              class="cta-btn cta-secondary"
+              href="https://www.linkedin.com/in/brandongay-sg/"
+              target="_blank"
+              rel="noopener noreferrer"
+              id="link-linkedin"
+              title="LinkedIn profile link"
+            >
+              LinkedIn Profile
+            </a>
+          </div>
+        </div>
+        <img
+          class="layer layer-near"
+          src="./assets/layers/s6-near.webp"
+          alt=""
+          aria-hidden="true"
+        />
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Scroll-height track driving pure reversible scroll progress p (0..1) -->
+  <div id="scroll-track" class="scroll-track" aria-hidden="true"></div>
+
+  <!-- 1-Page Printable Executive Summary Modal -->
+  <dialog id="summary-dialog" class="modal-dialog summary-dialog" aria-labelledby="summary-title">
+    <div class="modal-surface summary-surface">
+      <div class="modal-head no-print">
+        <div>
+          <h3 id="summary-title">1-Page Executive Summary</h3>
+          <p class="modal-subtitle">Brandon Gay · Applied AI &amp; Internal Systems</p>
+        </div>
+        <div class="summary-head-actions">
+          <button type="button" class="cta-btn cta-primary" id="btn-print-summary">
+            Print / Save PDF
+          </button>
+          <button type="button" class="modal-close" id="summary-close" aria-label="Close summary">
+            Close
+          </button>
+        </div>
+      </div>
+
+      <article class="printable-sheet" id="printable-sheet">
+        <div class="sheet-header">
+          <div>
+            <h2>Brandon Gay</h2>
+            <p class="sheet-role">
+              Practical AI &amp; Internal Systems · 13+ years across M&amp;E, operations &amp; AI · MSc Information Systems, NTU
+            </p>
+          </div>
+          <div class="sheet-contact">
+            <span>Singapore</span>
+            <span>github.com/g-pengrend</span>
+            <span>linkedin.com/in/brandongay-sg</span>
+          </div>
+        </div>
+
+        <p class="sheet-intro">
+          Focused on practical internal systems that reduce manual errors, consolidate scattered
+          spreadsheets, keep company data private, and ship autonomous AI production pipelines.
+        </p>
+
+        <h3 class="sheet-sec-label">Featured Portfolio Systems</h3>
+        <div class="sheet-grid">
+          <div class="sheet-item">
+            <h3>E.LITE AI, Private AI Assistant &amp; .docx Generator</h3>
+            <p>
+              Deployed on-premise internal AI workspaces supporting 120+ concurrent users for SOP
+              search and automated formatted Word (.docx) drafting with zero external data exposure.
+            </p>
+          </div>
+          <div class="sheet-item">
+            <h3>InternTrack, Internship Placement &amp; Visit Planner</h3>
+            <p>
+              Replaced 6+ disconnected Excel workbooks with proximity scoring, a 6-stage Kanban
+              pipeline, and a Singapore OneMap visit planner, resolving 45%+ record mismatches.
+            </p>
+          </div>
+          <div class="sheet-item">
+            <h3>LeadFlow AI, Card Scanner, ACRA Verifier &amp; Email Studio</h3>
+            <p>
+              Built batch business card extraction, live Singapore ACRA UEN registry verification,
+              LinkedIn context matching, and tailored Email Studio outreach drafting.
+            </p>
+          </div>
+          <div class="sheet-item">
+            <h3>4D Vision Studio, AI Photo/Video Booth &amp; Theme Engine</h3>
+            <p>
+              Shipped a dual-GPU interactive virtual try-on and animated morph kiosk with instant
+              QR/print delivery, cutting new campaign theme turnaround from 1-2 weeks to 2-3 hours.
+            </p>
+          </div>
+          <div class="sheet-item sheet-item-wide">
+            <h3>Spatial Graph AI, Singapore Job Recommender (GraphSAGE)</h3>
+            <p>
+              Built a 25,610-node, 79.4M-edge 2-hop graph attention recommender ranking Singapore
+              roles by skill similarity and transit hub commute radius.
+            </p>
+          </div>
+        </div>
+
+        <h3 class="sheet-sec-label">Additional Engineering &amp; R&amp;D Systems</h3>
+        <div class="sheet-grid">
+          <div class="sheet-item">
+            <h3>Procedural Code-to-Video Production Engine</h3>
+            <p>
+              Python procedural halftone and motion renderer, procedural audio mixer, automated reel
+              verification and grading loop, and multi-format short-form video pipeline with 12+
+              delivered episodes.
+            </p>
+          </div>
+          <div class="sheet-item">
+            <h3>Multi-Shot Generative Video Pipeline (ComfyUI &amp; MiniMax H3)</h3>
+            <p>
+              Automated 2-pass character-consistent video workflow combining zero-training identity
+              conditioning (RefMod), headless multi-shot orchestration, and 2x RelayVSR upscaling.
+            </p>
+          </div>
+          <div class="sheet-item">
+            <h3>Hospitality &amp; Property Operations Agent</h3>
+            <p>
+              Isolated Python/ARM64 agent workspace for guest communication, property operations,
+              and OTA calendar and rate intelligence backed by persistent graph memory (GBrain).
+            </p>
+          </div>
+          <div class="sheet-item">
+            <h3>On-Premise Dual-GPU Cluster &amp; Agent Memory Infrastructure</h3>
+            <p>
+              Self-hosted dual NVIDIA DGX Spark (ARM64, 128 GB unified memory) cluster serving local
+              quantized LLMs, decoupled ComfyUI image/video workers, and cross-agent persistent
+              memory sync.
+            </p>
+          </div>
+        </div>
+
+        <div class="sheet-footer">
+          <strong>Selected Engineering Stack:</strong>
+          Python, PyTorch Geometric (GraphSAGE), FastAPI, On-Premise LLMs &amp; OpenXML Pipelines,
+          ComfyUI &amp; Procedural Video Rendering, Leaflet / OneMap Spatial Tooling, NVIDIA DGX Spark.
+        </div>
+      </article>
+    </div>
+  </dialog>
+
+  <script src="./app.js"></script>
+</body>
+</html>

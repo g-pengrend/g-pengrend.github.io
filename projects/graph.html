@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spatial Graph AI - Large-Scale GraphSAGE Simulation &amp; Recommendations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./project.css" />
+</head>
+<body class="is-cyan">
+  <nav class="journey-nav" aria-label="Project navigation">
+    <div class="journey-nav-inner">
+      <a class="back-link" href="../index.html?p=0.810">&larr; Back to Showcase</a>
+      <div class="project-switcher">
+        <a class="switcher-pill" href="./elite.html">E.LITE AI</a>
+        <a class="switcher-pill" href="./interntrack.html">InternTrack</a>
+        <a class="switcher-pill" href="./leadflow.html">LeadFlow AI</a>
+        <a class="switcher-pill" href="./photobooth.html">4D Studio</a>
+        <a class="switcher-pill is-current" href="./graph.html">Graph AI</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="journey-main">
+    <section class="journey-hero">
+      <div>
+        <span class="journey-tag">Graph Neural Intelligence &amp; Recommender</span>
+        <h1>Simulate Complex Connections &amp; Rank Best Matches</h1>
+        <p class="journey-lead">
+          When recommendations span tens of thousands of locations, guests, or project resources,
+          simple keyword filters miss hidden relationships. GraphSAGE learns multi-hop spatial
+          connections across millions of links and ranks top-scoring matches live.
+        </p>
+      </div>
+      <div class="metric-panel">
+        <div class="metric-card">
+          <div class="metric-value">25,610 Graph Nodes</div>
+          <div class="metric-label">Traversed dynamically across 79.4M edges in real time</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">2-Hop Attention Radar</div>
+          <div class="metric-label">Visualizes why each venue or option is pulled and ranked</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">0.0004 Training Loss</div>
+          <div class="metric-label">GraphSAGE embeddings deliver instant top-9 affinity picks</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="journey-shell">
+      <div class="journey-content">
+        <!-- Outcome Step 1 -->
+        <article class="step-block">
+          <div class="step-text">
+            <span class="step-phase">1. Multi-Hop Graph Simulation</span>
+            <h2>See Hidden Relationships Across Large Networks</h2>
+            <p>
+              Instead of guessing from flat spreadsheets, a persona profile or anchor node sends
+              live signals across neighbors and second-degree connections to uncover the strongest
+              network fit.
+            </p>
+            <ul class="step-points">
+              <li>Scans 25,610 interconnected nodes and 79.4M relationship edges</li>
+              <li>Compares direct proximity alongside 2-hop peer similarity</li>
+              <li>Surfaces why each connection scored well instead of black-box picks</li>
+            </ul>
+          </div>
+          <div class="step-visual">
+            <figure class="outcome-frame">
+              <img
+                src="../assets/outcomes/graph-outcome-1.webp"
+                alt="Precision glass network sculpture illuminated by clean cyan links on dark slate"
+              />
+              <figcaption class="outcome-caption">
+                Interactive graph simulation maps shared context across tens of thousands of nodes
+              </figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <!-- Outcome Step 2 -->
+        <article class="step-block step-reverse">
+          <div class="step-text">
+            <span class="step-phase">2. Ranked Recommendations</span>
+            <h2>Turn Complex Network Signals into Ranked Decisions</h2>
+            <p>
+              Once GraphSAGE finishes attention traversal, teams see clear ranked results ordered
+              by match affinity, so site selection, venue matching, and planning happen in seconds.
+            </p>
+            <ul class="step-points">
+              <li>Delivers ranked shortlist cards with transparent affinity weights</li>
+              <li>Supports both persona-based discovery and item-to-item lookup</li>
+              <li>Built for low-latency deployment over FastAPI and GPU inference</li>
+            </ul>
+          </div>
+          <div class="step-visual">
+            <figure class="outcome-frame">
+              <img
+                src="../assets/outcomes/graph-outcome-2.webp"
+                alt="Curated architectural planning deck showcasing top-ranked match outcomes"
+              />
+              <figcaption class="outcome-caption">
+                Multi-hop graph signals distill into clear, explainable top-ranked choices
+              </figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <!-- Outcome Step 3: GraphSAGE Architecture Diagram -->
+        <article class="step-block step-full">
+          <div class="step-text">
+            <span class="step-phase">Simulation Architecture</span>
+            <h2>How 2-Hop GraphSAGE Scoring Works</h2>
+          </div>
+          <div class="story-diagram">
+            <div class="diagram-row">
+              <div class="diagram-node is-highlight">
+                <div class="node-kicker">1. Query Anchor</div>
+                <div class="node-title">Profile or Site Seed</div>
+                <div class="node-desc">Starts with a guest persona, category, or target location</div>
+              </div>
+              <div class="diagram-node">
+                <div class="node-kicker">2. 2-Hop Traversal</div>
+                <div class="node-title">25,610 Nodes &amp; 79.4M Edges</div>
+                <div class="node-desc">Weighted attention aggregates shared neighbors and traits</div>
+              </div>
+            </div>
+            <div class="diagram-arrow">&darr; GraphSAGE Inference (0.0004 avg loss)</div>
+            <div class="diagram-node is-highlight">
+              <div class="node-kicker">3. Ranked Decision Deck</div>
+              <div class="node-title">Top 9 Spatial &amp; Experience Matches</div>
+              <div class="node-desc">Clear affinity scores and explainable connection trails</div>
+            </div>
+          </div>
+        </article>
+
+        <section class="ham-fit" aria-label="Business and operational value">
+          <h2>Where This Delivers Impact</h2>
+          <p>
+            Applicable anywhere teams match people, physical locations, or complex catalogs across
+            shared history and constraints.
+          </p>
+          <div class="ham-fit-grid">
+            <div class="fit-item">
+              <strong>Venue &amp; Site Recommendation</strong>
+              <span>Match event concepts to proven locations using historical crowd and space fit.</span>
+            </div>
+            <div class="fit-item">
+              <strong>Explainable Match Ranking</strong>
+              <span>Inspect the exact 2-hop graph trail behind every recommended option.</span>
+            </div>
+            <div class="fit-item">
+              <strong>Scale Without Slowdowns</strong>
+              <span>Handle tens of thousands of nodes and millions of edges inside one fast UI.</span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Sticky Right Side Rail: Live Product Screenshots -->
+      <aside class="live-rail" aria-label="Live product screens">
+        <div class="rail-head">
+          <div class="rail-kicker">Working Software</div>
+          <h2>Live Product Screens</h2>
+          <p>Click any screen to inspect the deployed GraphSAGE web simulator full-screen.</p>
+        </div>
+        <div class="rail-list">
+          <div class="rail-shot">
+            <video
+              src="../assets/media/graph-traversal.mp4"
+              poster="../assets/media/graph-poster.webp"
+              muted
+              playsinline
+              autoplay
+              loop
+              data-video-src="../assets/media/graph-traversal.mp4"
+              data-shot-title="Live GraphSAGE 2-Hop Traversal Clip"
+              data-shot-desc="Screen recording of the deployed GraphSAGE engine scanning 25,610 nodes and ranking Singapore commute-filtered matches."
+            ></video>
+            <button
+              type="button"
+              class="shot-bar"
+              data-video-src="../assets/media/graph-traversal.mp4"
+              data-shot-title="Live GraphSAGE 2-Hop Traversal Clip"
+              data-shot-desc="Screen recording of the deployed GraphSAGE engine scanning 25,610 nodes and ranking Singapore commute-filtered matches."
+            >
+              <span class="shot-bar-title">Live Traversal Clip</span>
+              <span class="shot-bar-cta">Play Large</span>
+            </button>
+          </div>
+          <div class="rail-shot">
+            <img
+              src="../assets/screenshots/graph-radar.png"
+              alt="Spatial GraphSAGE deployed 2-hop attention traversal simulation view"
+              data-shot-src="../assets/screenshots/graph-radar.png"
+              data-shot-title="2-Hop Graph Attention Traversal"
+              data-shot-desc="Live force-directed graph simulation tracing connections across anchor profiles and neighbor nodes."
+            />
+            <button
+              type="button"
+              class="shot-bar"
+              data-shot-src="../assets/screenshots/graph-radar.png"
+              data-shot-title="2-Hop Graph Attention Traversal"
+              data-shot-desc="Live force-directed graph simulation tracing connections across anchor profiles and neighbor nodes."
+            >
+              <span class="shot-bar-title">2-Hop Attention Radar</span>
+              <span class="shot-bar-cta">Inspect</span>
+            </button>
+          </div>
+          <div class="rail-shot">
+            <img
+              src="../assets/screenshots/graph-results.png"
+              alt="GraphSAGE matching complete view showing 25,610 nodes scanned and top 9 ranked results"
+              data-shot-src="../assets/screenshots/graph-results.png"
+              data-shot-title="GraphSAGE Ranked Recommendation Deck"
+              data-shot-desc="Deployed engine output showing 25,610 nodes scanned, 142,800 edges traversed, and top 9 ranked matches."
+            />
+            <button
+              type="button"
+              class="shot-bar"
+              data-shot-src="../assets/screenshots/graph-results.png"
+              data-shot-title="GraphSAGE Ranked Recommendation Deck"
+              data-shot-desc="Deployed engine output showing 25,610 nodes scanned, 142,800 edges traversed, and top 9 ranked matches."
+            >
+              <span class="shot-bar-title">Ranked Matches Output</span>
+              <span class="shot-bar-cta">Inspect</span>
+            </button>
+          </div>
+        </div>
+        <p class="rail-note">
+          Powered by PyTorch Geometric GraphSAGE (0.0004 loss across 25,610 nodes and 79.4M edges).
+        </p>
+      </aside>
+    </div>
+
+    <footer class="journey-footer">
+      <a class="footer-btn footer-btn-secondary" href="./photobooth.html">&larr; Previous: 4D Studio</a>
+      <a class="footer-btn footer-btn-primary" href="../index.html?p=0.98">Continue to Next Steps &rarr;</a>
+    </footer>
+  </main>
+
+  <dialog id="lightbox-dialog" class="lightbox-dialog" aria-labelledby="lightbox-title">
+    <div class="lightbox-surface">
+      <div class="lightbox-head">
+        <div>
+          <h3 id="lightbox-title">Preview</h3>
+          <p id="lightbox-desc"></p>
+        </div>
+        <button type="button" class="lightbox-close" id="lightbox-close">Close</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" src="" alt="" />
+        <video id="lightbox-video" class="is-hidden-media" controls loop muted playsinline></video>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./project.js"></script>
+</body>
+</html>
